@@ -17,6 +17,9 @@ All forks have also died, so I took matters into my own hands and forked the pro
 
 Blessed is a fantastic project, so I revived this masterpiece from the dead under the name "Re-Blessed", as I wasn’t able to find any other TUI libraries that had exactly what a TUI application needed!
 
+If you need to use ```blessed-contrib```, installing both packages will not be sufficient. You can find the solution to this issue [here](https://github.com/kenan238/reblessed/issues/18#issuecomment-2727037149).
+
+
 ## Install
 
 ### Latest release
